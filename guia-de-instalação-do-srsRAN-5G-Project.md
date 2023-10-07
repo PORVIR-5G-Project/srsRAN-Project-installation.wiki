@@ -127,7 +127,7 @@ digite o seguinte comando para visualizar as portas do computador:
 
        ss -l
 
-Depois, clique com botão direito na aba do terminal e selecione “chance settings”. E agora colocando a seguinte configuração no Putty:
+Depois, clique com botão direito na aba do terminal e selecione “chance settings”. E agora colocando a seguinte configuração no Putty; Vá para Connection ->SSH ->Tunnels e nos seguintes campos, digite as portas do teu computador disponíveis ou o exemplo abaixo:
 	
       source port: 4000
       destination: (nome do computador):3000
