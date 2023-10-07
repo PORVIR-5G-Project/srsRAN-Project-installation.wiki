@@ -129,32 +129,12 @@ digite o seguinte comando para visualizar as portas do computador:
 
 Depois, clique com botão direito na aba do terminal e selecione “chance settings”. E agora colocando a seguinte configuração no Putty:
 	
-![image](https://github.com/PORVIR-5G-Project/srsRAN-Project-installation/assets/92041109/324b60f7-d60a-46b7-9ab4-31ad1fcedf6f)
+      source port: 4000
+      destination: (nome do computador):3000
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Depois clique em apply e digite o endereço no navegador
+      
+      localhost:4000
 
 
 11.1 – Após isso e realizar o login, deve-se criar um UE, colocando as seguintes configurações nele:
