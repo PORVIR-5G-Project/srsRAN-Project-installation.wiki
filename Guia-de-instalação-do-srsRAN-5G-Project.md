@@ -30,9 +30,9 @@ foi usado o Ubuntu terminal 20.04.6 LTS para rodar esse tutorial
 
 3.2.1 – lembre-se de instalar as imagens do uhd.
 
-	uhd_images_downloader
-	uhd_usrp_probe
-	uhd_find_devices
+	sudo uhd_images_downloader
+	sudo uhd_usrp_probe
+	sudo uhd_find_devices
 
 
 4.0 – Clonado e fazendo build, clone o projeto:
